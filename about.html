@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Giới thiệu dự án — AnatomAR</title>
+  <meta name="description" content="Giới thiệu AnatomAR — bài tập lớn CSE122: mục tiêu học tập, hướng dẫn sử dụng, nguồn tham khảo, giải thích kỹ thuật cho sinh viên tự học.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Cpath%20d='M16%2028C7%2021%202%2015.5%202%2010.5%202%206.4%205.2%203.5%208.9%203.5c2.7%200%205.3%201.5%207.1%204.1%201.8-2.6%204.4-4.1%207.1-4.1%203.7%200%206.9%202.9%206.9%207C30%2015.5%2025%2021%2016%2028Z'%20fill='%23c8323c'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <a class="skip-link" href="#main">Chuyển tới nội dung chính</a>
+  <header id="site-header"></header>
+
+  <main id="main">
+    <div class="page-head">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Đường dẫn"><a href="index.html">Trang chủ</a> › <span>Giới thiệu</span></nav>
+        <h1>Về dự án AnatomAR</h1>
+        <p>Bài tập lớn môn CSE122 — Web cơ bản. Một website học giải phẫu hệ tuần hoàn chạy hoàn toàn phía trình duyệt: HTML ngữ nghĩa + CSS + JavaScript thuần, không framework, không dịch vụ trả phí.</p>
+      </div>
+    </div>
+
+    <div class="container section">
+      <div class="grid grid-2">
+        <section class="card reveal">
+          <h2>Mục tiêu học tập</h2>
+          <p>Sau khi dùng AnatomAR, sinh viên y khoa mới bắt đầu có thể:</p>
+          <ul style="padding-left:20px;display:grid;gap:7px">
+            <li>Nhận biết 8 cơ quan/cấu trúc chính của hệ tuần hoàn.</li>
+            <li>Quan sát vị trí tương đối của chúng trên hình cơ thể và sơ đồ.</li>
+            <li>Hiểu chức năng, cấu tạo cơ bản và đường đi của máu qua hai vòng tuần hoàn.</li>
+            <li>Tự kiểm tra bằng trắc nghiệm có giải thích ngay.</li>
+            <li>Theo dõi tiến độ và kết quả luyện tập của bản thân.</li>
+          </ul>
+          <div class="callout callout-warn mt-2 mb-0">Nội dung ở mức nhập môn, không trình bày như lời khuyên chẩn đoán hay điều trị.</div>
+        </section>
+
+        <section class="card reveal">
+          <h2>Hướng dẫn sử dụng nhanh</h2>
+          <ol style="padding-left:20px;display:grid;gap:9px">
+            <li><b>Học:</b> vào <a href="learn.html">Học theo hệ</a>, đi theo 5 chương từ tổng quan đến ôn tập; mỗi bài có nút “Bài tiếp”.</li>
+            <li><b>Quan sát:</b> mở <a href="map.html">Bản đồ tuần hoàn</a>, rê chuột lên cấu trúc để đọc chú thích; nhấn để ghim và mở bài học. Dùng bảng điều khiển để phóng to, tắt/bật lớp mạch, đổi tốc độ dòng chảy.</li>
+            <li><b>Luyện:</b> vào <a href="practice.html">Luyện tập</a>, chọn bộ đề theo chương hoặc cấu trúc; trả lời từng câu và đọc giải thích ngay.</li>
+            <li><b>Theo dõi:</b> đánh dấu “đã học xong” trong bài; xem điểm và lịch sử ở <a href="progress.html">Tiến độ</a>.</li>
+            <li><b>Tài khoản:</b> <a href="auth.html">đăng nhập demo</a> — sinh viên <code>sinhvien@anatomar.vn</code>, giảng viên <code>giangvien@anatomar.vn</code>, mật khẩu <code>123456</code>.</li>
+          </ol>
+        </section>
+      </div>
+
+      <section class="section" id="sources">
+        <div class="section-title"><h2>Khảo sát trang tham khảo &amp; nguồn học liệu</h2><span class="rule" aria-hidden="true"></span></div>
+        <div class="card reveal">
+          <h3>Trang tham khảo: RASA Human Atlas</h3>
+          <p>Nhóm đã truy cập và khảo sát trang <a href="https://www.rasa.org.vn/vi/human-atlas?body=male&amp;systems=skeletal%2Cmuscular" target="_blank" rel="noreferrer">rasa.org.vn/vi/human-atlas</a> (Atlas giải phẫu 3D của RASA). Những điểm tổ chức nội dung đáng học hỏi mà AnatomAR kế thừa ở mức 2D:</p>
+          <ul style="padding-left:20px;display:grid;gap:7px">
+            <li><b>Module rõ ràng:</b> Atlas 3D / Luyện tập / Thuật ngữ / Thiết diện / Nguồn dữ liệu — AnatomAR dùng các mục tương ứng: Bản đồ / Luyện tập / Bài học / Giới thiệu–nguồn.</li>
+            <li><b>Nhóm cấu trúc theo hệ cơ quan</b> với màu quy ước (động mạch đỏ, tĩnh mạch xanh) và bật/tắt từng hệ — AnatomAR có bộ chọn hệ và công tắc lớp mạch.</li>
+            <li><b>Minh bạch về màu:</b> “màu sắc hỗ trợ quan sát, không biểu thị màu mô thực tế” — AnatomAR ghi chú tương tự ở chân trang và chú giải bản đồ.</li>
+            <li><b>Disclaimer học liệu:</b> không dùng cho chẩn đoán/phẫu thuật; ghi nguồn dữ liệu đầy đủ — AnatomAR áp dụng cả hai.</li>
+          </ul>
+          <p class="mb-0"><b>Khác biệt có chủ đích:</b> RASA dùng mô hình 3D dựng từ BodyParts3D/HRA; AnatomAR dùng <b>SVG 2D tự vẽ</b> phù hợp phạm vi môn Web cơ bản và không tuyên bố là mô hình 3D. AnatomAR <b>không sao chép</b> hình học, dữ liệu hay nội dung chữ của RASA — chỉ tham khảo cách tổ chức.</p>
+        </div>
+        <div class="card reveal mt-2">
+          <h3>Nguồn nội dung &amp; bản quyền tài nguyên</h3>
+          <ul style="padding-left:20px;display:grid;gap:7px;margin-bottom:0">
+            <li><b>Học liệu chữ:</b> nhóm tự biên soạn bằng tiếng Việt ở mức nhập môn, dựa trên kiến thức giải phẫu–sinh lý tuần hoàn phổ biến trong giáo trình y khoa năm đầu (tim bốn buồng, hai vòng tuần hoàn, ba lớp áo mạch máu…). Không trích nguyên văn từ nguồn nào.</li>
+            <li><b>Hình ảnh:</b> toàn bộ sơ đồ là SVG do nhóm tự vẽ trong mã nguồn (js/data/illustrations.js, js/map.js) — không dùng ảnh bên ngoài, không vấn đề bản quyền.</li>
+            <li><b>Font &amp; thư viện:</b> chỉ dùng font hệ thống và JavaScript thuần; không CDN, không API trả phí, chạy offline.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="demo">
+        <div class="section-title"><h2>Phần demo &amp; phần cần backend thật</h2><span class="rule" aria-hidden="true"></span></div>
+        <div class="grid grid-2">
+          <div class="card reveal" style="border-top:4px solid var(--amber)">
+            <h3><span class="badge badge-amber">Demo</span> Đang là demo (chạy phía trình duyệt)</h3>
+            <ul style="padding-left:20px;display:grid;gap:7px;margin-bottom:0">
+              <li><b>Tài khoản &amp; đăng nhập:</b> lưu trong <code>localStorage</code>, mật khẩu dạng thô, không mã hóa, không đồng bộ thiết bị. Không dùng mật khẩu thật!</li>
+              <li><b>Tiến độ &amp; lịch sử:</b> lưu theo email tài khoản trên cùng trình duyệt; xóa dữ liệu duyệt web là mất.</li>
+              <li><b>Quản trị giảng viên:</b> thêm/xóa câu hỏi bổ sung lưu cục bộ; “kết quả lớp học” gồm dữ liệu mẫu được ghi nhãn rõ.</li>
+              <li><b>Phân quyền:</b> kiểm tra vai trò phía client chỉ để minh họa luồng, không phải bảo mật.</li>
+            </ul>
+          </div>
+          <div class="card reveal" style="border-top:4px solid var(--oxy)">
+            <h3><span class="badge badge-oxy">Thật</span> Đã hoạt động thật (không cần máy chủ)</h3>
+            <ul style="padding-left:20px;display:grid;gap:7px;margin-bottom:0">
+              <li>Toàn bộ 9 bài học, 5 chương, minh họa SVG.</li>
+              <li>Bản đồ tương tác: tooltip, tô sáng, pan/zoom, bàn phím, tải SVG.</li>
+              <li>Ngân hàng 96 câu biên soạn sẵn; trộn đề, chấm điểm, giải thích, tổng kết, làm lại.</li>
+              <li>Tiến độ cá nhân, lọc lịch sử, đánh dấu đã học, tự ghi nhận khi đạt ≥70%.</li>
+            </ul>
+            <p class="small muted mt-2 mb-0"><b>Mở rộng thành sản phẩm thật:</b> cần backend (Node/Express hoặc tương đương) + cơ sở dữ liệu, API đăng nhập với băm mật khẩu (bcrypt) và phiên/token, đồng bộ tiến độ, phân quyền phía máy chủ.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="ky-thuat">
+        <div class="section-title"><h2>Dành cho sinh viên tự đọc mã</h2><span class="rule" aria-hidden="true"></span></div>
+
+        <div class="card reveal mb-2">
+          <h3>1. Cấu trúc HTML chính</h3>
+          <p>Mỗi trang có cùng bộ khung ngữ nghĩa; thanh điều hướng và chân trang được <code>js/app.js</code> dựng chung để không lặp mã:</p>
+          <pre style="background:var(--ink);color:#dce7f2;padding:16px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.6"><code>&lt;body data-page="learn"&gt;          ← đánh dấu mục nav đang mở
+  &lt;header id="site-header"&gt;       ← app.js dựng nav + phiên đăng nhập
+  &lt;main id="main"&gt;
+    &lt;div class="page-head"&gt;…&lt;/div&gt;  ← tiêu đề trang + breadcrumb
+    &lt;div id="learn-root"&gt;…&lt;/div&gt;    ← vùng nội dung riêng của trang
+  &lt;/main&gt;
+  &lt;footer id="site-footer"&gt;       ← app.js dựng chân trang + disclaimer
+&lt;/body&gt;</code></pre>
+          <p class="mb-0">Vùng <code>#…-root</code> được script riêng của trang (vd <code>js/learn.js</code>) đổ nội dung từ dữ liệu — tách bạch giao diện, dữ liệu và logic.</p>
+        </div>
+
+        <div class="card reveal mb-2">
+          <h3>2. SVG biểu diễn cơ quan &amp; cách tô sáng</h3>
+          <p>Mỗi cấu trúc là một nhóm có mã định danh rõ ràng, chứa hình vẽ (<code>.shape</code>), vùng bắt chuột trong suốt (<code>.hit</code>) và nhãn:</p>
+          <pre style="background:var(--ink);color:#dce7f2;padding:16px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.6"><code>&lt;g class="struct" id="struct-tim" data-struct="tim"
+   tabindex="0" role="button" aria-label="Tim: …"&gt;
+  &lt;path class="shape" d="…" fill="url(#grad-heart)"/&gt;
+  …nhãn, leader line…
+&lt;/g&gt;</code></pre>
+          <p class="mb-0">CSS định nghĩa ba trạng thái: mặc định, <code>.struct:hover .shape</code> (rê chuột/tiêu điểm — viền sáng hổ phách) và <code>.struct.is-selected .shape</code> (đang chọn — viền sáng đỏ). JS chỉ việc thêm/bớt lớp, không vẽ lại hình.</p>
+        </div>
+
+        <div class="card reveal mb-2">
+          <h3>3. Tooltip lấy dữ liệu ra sao</h3>
+          <p>Khi rê chuột vào nhóm, JS đọc <code>data-struct</code> rồi tra mảng <code>MAP_STRUCTURES</code> (trong <code>js/data/lessons.js</code>) để lấy tên, vị trí, chức năng và id bài học:</p>
+          <pre style="background:var(--ink);color:#dce7f2;padding:16px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.6"><code>g.addEventListener("pointerenter", (e) =&gt; {
+  const s = MAP_STRUCTURES.find(x =&gt; x.id === g.dataset.struct);
+  // đổ s.name / s.position / s.func vào #map-tooltip,
+  // đặt tooltip cạnh con trỏ, kẹp trong khung sân khấu
+});</code></pre>
+          <p class="mb-0">Nhấn vào cấu trúc → tooltip được “ghim” (có liên kết Mở bài học) và thẻ “Cấu trúc đang chọn” cập nhật. Bàn phím: Tab tới nhóm, Enter chọn; phím 1–8 chọn nhanh.</p>
+        </div>
+
+        <div class="card reveal mb-2">
+          <h3>4. Tổ chức dữ liệu bài học &amp; câu hỏi</h3>
+          <pre style="background:var(--ink);color:#dce7f2;padding:16px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.6"><code>// js/data/lessons.js
+CHAPTERS = [{ id:"c2", title:"Trái tim…", lessons:["tim","he-dan-truyen"] }, …]
+LESSONS  = [{ id:"tim", chapter:"c2", order:3, name, short, position,
+              functions[], structure[], how, example, keywords[],
+              illustration:"heart", related[], quickCheck[] }, …]
+
+// js/data/questions.js — mỗi câu gắn với một bài qua trường lesson
+{ id:"ti3", lesson:"tim", q:"Van nằm giữa nhĩ trái và thất trái?",
+  options:[4 lựa chọn], answer:1, explain:"Van hai lá…" }</code></pre>
+          <p class="mb-0">Bộ đề theo chương tự gom câu theo <code>lesson</code>; thêm câu hỏi chỉ cần thêm object vào mảng (hoặc dùng form giảng viên). Không câu nào lộ đáp án trước khi trả lời vì <code>answer</code> chỉ được đọc sau cú nhấp.</p>
+        </div>
+
+        <div class="card reveal mb-2">
+          <h3>5. Luồng làm bài – chấm điểm – giải thích</h3>
+          <ol style="padding-left:20px;display:grid;gap:6px;margin-bottom:0">
+            <li><code>Practice.start()</code> trộn câu (<code>App.shuffle</code>), lấy tối đa 20 câu, trộn cả thứ tự đáp án và ánh xạ lại chỉ số đúng.</li>
+            <li>Mỗi câu render 4 nút; nhấp → khóa nút, tô xanh đáp án đúng / đỏ đáp án sai, hiện khung giải thích, tăng điểm nếu đúng.</li>
+            <li>Hết câu → màn hình tổng kết: vòng phần trăm, nhận xét theo mức điểm, thời gian, xem lại từng câu; kết quả ghi vào <code>Store.addResult()</code>.</li>
+            <li>Đạt ≥70% bộ theo cấu trúc → tự đánh dấu bài học đã học. “Làm lại” tạo lượt trộn mới.</li>
+          </ol>
+        </div>
+
+        <div class="card reveal mb-2">
+          <h3>6. Demo vs. backend thật</h3>
+          <p class="mb-0">Xem <a href="#demo">mục phía trên</a>. Tóm tắt: <code>js/storage.js</code> là “ kho dữ liệu” duy nhất (localStorage) — thay các hàm của nó bằng lời gọi API (<code>fetch</code>) là có thể chuyển sang backend thật mà không phải sửa giao diện.</p>
+        </div>
+
+        <div class="card reveal">
+          <h3>7. Tệp quan trọng &amp; cách chạy</h3>
+          <pre style="background:var(--ink);color:#dce7f2;padding:16px;border-radius:10px;overflow-x:auto;font-size:.84rem;line-height:1.6"><code>index/learn/lesson/map/practice/progress/auth/teacher/about.html
+css/style.css              ← toàn bộ giao diện
+js/data/lessons.js         ← chương, bài học, chú thích bản đồ
+js/data/questions.js       ← ngân hàng 96 câu
+js/data/illustrations.js   ← 9 sơ đồ SVG bài học
+js/storage.js              ← tài khoản demo + tiến độ (localStorage)
+js/app.js                  ← nav, footer, toast, tiện ích
+js/map.js                  ← bản đồ tương tác + bảng điều khiển
+js/practice.js             ← engine trắc nghiệm
+js/learn.js  js/lesson.js  js/progress.js  js/teacher.js  js/auth.js  js/home.js
+
+Chạy:  python -m http.server 8000   (hoặc npx serve .)
+Mở:    http://localhost:8000</code></pre>
+          <p class="mb-0">Cũng có thể mở trực tiếp <code>index.html</code> bằng trình duyệt; dùng server cục bộ để hành vi giống môi trường web thật nhất.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-title"><h2>Đề xuất mở rộng</h2><span class="rule" aria-hidden="true"></span></div>
+        <div class="grid grid-3">
+          <div class="card reveal"><h3>Nội dung</h3><p class="small muted mb-0">Thêm hệ hô hấp, tiêu hóa theo đúng khung dữ liệu hiện có; nâng mỗi bộ đề lên đủ 20 câu; thêm flashcard thuật ngữ Anh–Việt.</p></div>
+          <div class="card reveal"><h3>Tương tác</h3><p class="small muted mb-0">Chế độ “điền nhãn trống” trên SVG (kéo thả tên vào cơ quan); mô phỏng nhịp tim co/giãn theo thì; câu hỏi hình ảnh.</p></div>
+          <div class="card reveal"><h3>Hệ thống</h3><p class="small muted mb-0">Backend + đăng nhập thật, đồng bộ tiến độ đa thiết bị, lớp học thật cho giảng viên, xuất bảng điểm CSV.</p></div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data/lessons.js"></script>
+  <script src="js/data/questions.js"></script>
+  <script src="js/data/illustrations.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,8 +1,8 @@
 # AnatomAR — Website học giải phẫu hệ tuần hoàn
 
-Đồ án môn **CSE122** (Nhập lập trình Web). Website tiếng Việt giúp sinh viên y năm nhất
-học giải phẫu **theo hệ cơ quan**, ưu tiên **hệ tuần hoàn**: 9 bài học (mỗi bài một
-**minh họa 3D tương tác**), bản đồ tuần hoàn **3D**,
+Đồ án môn **CSE122** (Nhập môn lập trình Web). Website tiếng Việt giúp sinh viên
+học giải phẫu **theo hệ cơ quan**, các **hệ cơ quan ** với :  bài học (mỗi bài một
+**minh họa 3D tương tác**sơ đồ SVG ), bản đồ tuần hoàn **3D**,
 **mô hình tim 3D** nạp từ file `.glb` thật (Three.js) với mô phỏng dòng máu + chế độ AR,
 **trình khám phá cơ thể người 3D** (467 cơ + 201 xương, mesh giải phẫu thật),
 **thư viện 7 cơ quan 3D** bằng model `.glb`, 140+ câu hỏi luyện tập,

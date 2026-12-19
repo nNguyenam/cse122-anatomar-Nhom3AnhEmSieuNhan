@@ -61,7 +61,7 @@ của website — hãy dùng Cách 1.
 |---|---|---|---|
 | Sinh viên | `sv@anatomar.vn` | `123456` | Học, bản đồ, luyện tập, tiến độ cá nhân (có sẵn dữ liệu mẫu) |
 | Giảng viên | `gv@anatomar.vn` | `123456` | Dashboard, xem tiến độ sinh viên, sửa mô tả bài học, quản lý câu hỏi |
-
+| Quản trị viên  | `qtv@anatomar.vn` | `123456` | Quản lý hệ thống , thêm mô hình  |
 Trang đăng nhập có nút **điền nhanh** hai tài khoản này. Khách chưa đăng nhập vẫn học và
 luyện tập được (tiến độ lưu tạm dưới khóa `guest`).
 

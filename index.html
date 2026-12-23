@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AnomAR — Học giải phẫu các hệ cơ quan qua mô hình 3D, sơ đồ tương tác và bài tập. Dự án CSE122." />
+  <meta name="theme-color" content="#070d18" />
+  <meta property="og:title" content="AnomAR - Học giải phẫu các hệ cơ quan" />
+  <meta property="og:description" content="Cơ thể người 3D giải phẫu thật, mô hình tim 3D, bản đồ tương tác, 9 bài học và 140+ câu hỏi trắc nghiệm cho sinh viên y năm nhất." />
+  <meta property="og:type" content="website" />
+  <title>AnomAR - Học giải phẫu các hệ cơ quan</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 28C8 22 3 17 3 11a7 7 0 0 1 13-3.6A7 7 0 0 1 29 11c0 6-5 11-13 17z' fill='%23ff4d5e'/%3E%3Cpath d='M6 15h6l2-5 3 9 2-4h7' stroke='%230b1424' stroke-width='2.2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=15" />
+  <link rel="stylesheet" href="css/responsive.css?v=12" />
+  <link rel="stylesheet" href="css/account.css?v=5" />
+  <link rel="stylesheet" href="css/workspaces.css?v=4" />
+  <link rel="stylesheet" href="css/body-atlas.css?v=1" />
+</head>
+<body>
+  <!-- Nền trang trí: quầng sáng + lưới + nhiễu hạt -->
+  <div class="bg-scene" aria-hidden="true">
+    <div class="bg-aurora bg-aurora-a"></div>
+    <div class="bg-aurora bg-aurora-b"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-grain"></div>
+  </div>
+
+  <!-- ================= THANH ĐIỀU HƯỚNG ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="AnomAR — về trang chủ">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="30" height="30" aria-hidden="true">
+          <path d="M16 28C8 22 3 17 3 11a7 7 0 0 1 13-3.6A7 7 0 0 1 29 11c0 6-5 11-13 17z" fill="var(--red)"/>
+          <path class="brand-ecg" d="M6 15h6l2-5 3 9 2-4h7" stroke="#0b1424" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-text"><span>Anom<span class="brand-accent">AR</span></span>
+          <small class="brand-sub">Học giải phẫu các hệ cơ quan</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#/" data-route="home">Trang chủ</a>
+        <a href="#/he-co-quan" data-route="systems">Hệ cơ quan</a>
+        <a href="#/tim-3d" data-route="heart3d">Tim 3D</a>
+        <a href="#/co-the-nguoi" data-route="body3d">Cơ thể người</a>
+        <a href="#/de-xuat-hoc-lieu" data-route="suggestions" class="nav-suggestions">Đề xuất học liệu</a>
+        <a href="#/bai-hoc" data-route="lessons">Bài học</a>
+        <div class="nav-group">
+          <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="navPracticeMenu">Luyện tập <span aria-hidden="true">▾</span></button>
+          <div class="nav-submenu" id="navPracticeMenu" hidden>
+            <a href="#/luyen-tap" data-route="practice">Trắc nghiệm</a>
+            <a href="#/flashcard" data-route="flashcard">Flashcard</a>
+          </div>
+        </div>
+        <div class="nav-group">
+          <button type="button" class="nav-group-toggle" aria-expanded="false" aria-controls="navOtherMenu">Khác <span aria-hidden="true">▾</span></button>
+          <div class="nav-submenu" id="navOtherMenu" hidden>
+            <a href="#/gioi-thieu" data-route="about">Giới thiệu</a>
+            <a href="#/tien-do" data-route="progress">Tiến độ</a>
+          </div>
+        </div>
+        <a href="#/giang-vien" data-route="teacher" id="navTeacher" class="nav-teacher" hidden>Giảng viên</a>
+        <a href="#/quan-tri" data-route="admin" id="navAdmin" class="nav-admin" hidden>Quản trị</a>
+      </nav>
+
+      <div class="header-actions">
+        <div id="userArea" class="user-area"><!-- main.js render --></div>
+        <button class="nav-toggle" id="navToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <!-- Dải điện tâm đồ chạy dưới header -->
+  </header>
+
+  <!-- ================= NỘI DUNG TRANG (router đổ vào đây) ================= -->
+  <main id="app" class="app-main" tabindex="-1">
+    <div class="page-loading" role="status">
+      <svg viewBox="0 0 120 40" width="150" aria-hidden="true" class="loader-ecg">
+        <path d="M0 20h30l6-12 8 24 6-12h70" fill="none" stroke="var(--red)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <p>Đang tải học liệu…</p>
+    </div>
+  </main>
+
+  <!-- ================= CHÂN TRANG ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>AnomAR</strong> — Học giải phẫu các hệ cơ quan.
+        <p class="footer-note">Nội dung phục vụ học tập, không phải lời khuyên chẩn đoán hay điều trị.
+        Tài khoản &amp; tiến độ là <b>bản demo lưu trong trình duyệt</b> (localStorage), chưa có máy chủ.</p>
+      </div>
+      <div class="footer-meta">
+        <span>Bài tập lớn CSE122 · Web cơ bản</span>
+        <a href="#/gioi-thieu">Hướng dẫn sử dụng</a>
+        <a href="https://github.com/khanhhuyen-ops/cse122-anatomar-team404" target="_blank" rel="noopener">Repo tham khảo ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tooltip dùng chung cho bản đồ SVG -->
+  <div id="mapTooltip" class="map-tooltip" role="tooltip" hidden></div>
+  <!-- Thông báo ngắn -->
+  <div id="toastArea" class="toast-area" aria-live="polite"></div>
+
+  <!-- Dữ liệu trước, module sau, main.js cuối cùng -->
+  <script src="js/data/lessons.js?v=3"></script>
+  <script src="js/data/questions.js?v=3"></script>
+  <script src="js/data/curriculum.js?v=3"></script>
+  <script src="js/data/heart3d.js?v=4"></script>
+  <script src="js/data/body3d.js?v=1"></script>
+  <script src="js/data/body-atlas.js?v=2"></script>
+  <script src="js/shared/store.js?v=9"></script>
+  <script src="js/shared/diagrams.js?v=5"></script>
+  <script src="js/shared/study-diagrams.js?v=2"></script>
+  <script src="js/shared/view-pan.js?v=2"></script>
+  <script src="js/shared/engine3d.js?v=11"></script>
+  <script src="js/shared/models3d.js?v=10"></script>
+  <script src="js/shared/lesson-models.js?v=5"></script>
+  <script src="js/data/body-pick-atlas.js?v=1"></script>
+  <script src="js/shared/body-picking.js?v=4"></script>
+<script src="js/shared/body3d.js?v=12"></script>
+  <script src="js/shared/illustrations3d.js?v=5"></script>
+  <script src="js/shared/map.js?v=15"></script>
+  <script src="js/shared/organs3d.js?v=3"></script>
+  <script src="js/shared/bodyhub.js?v=4"></script>
+  <script src="js/shared/body-atlas.js?v=2"></script>
+  <script src="js/student/quiz.js?v=4"></script>
+  <script src="js/student/flashcards.js?v=3"></script>
+  <script src="js/shared/heart3d.js?v=9"></script>
+  <script src="js/shared/views.js?v=16"></script>
+  <script src="js/visitor/auth.js?v=12"></script>
+  <script src="js/teacher/dashboard.js?v=2"></script>
+  <script src="js/shared/account-ui.js?v=2"></script>
+  <script src="js/admin/dashboard.js?v=6"></script>
+  <script src="js/shared/learning-studio.js?v=2"></script>
+  <script src="js/shared/catalog.js?v=4"></script>
+  <script src="js/shared/suggestions.js?v=1"></script>
+  <script src="js/visitor/home.js?v=3"></script>
+  <script src="js/shared/chatbot.js?v=4"></script>
+  <script src="js/main.js?v=19"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+

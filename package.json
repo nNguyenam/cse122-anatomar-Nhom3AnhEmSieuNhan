@@ -1,0 +1,24 @@
+{
+  "name": "anatomar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AnatomAR — website học giải phẫu hệ tuần hoàn bằng mô hình 3D tương tác (đồ án CSE122).",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "./",
+  "scripts": {
+    "start": "node server.js",
+    "serve:py": "py -m http.server 8080 --bind 127.0.0.1"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": [
+    "anatomy",
+    "threejs",
+    "education",
+    "vietnamese",
+    "static-site"
+  ]
+}

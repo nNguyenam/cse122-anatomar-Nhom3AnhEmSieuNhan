@@ -1,0 +1,48 @@
+# LICENSE — AnatomAR
+
+> **ĐỌC TRƯỚC KHI CÔNG BỐ REPO.** File này đang ở chế độ **mặc định an toàn**
+> và có chỗ trống bạn **phải tự điền**. Dự án là đồ án môn học, việc chọn giấy phép
+> là quyết định của nhóm tác giả — không ai được chọn thay.
+
+## Trạng thái hiện tại
+
+Copyright (c) 2026 **<ĐIỀN TÊN NHÓM / TÁC GIẢ — ví dụ "Nhóm 404, lớp CSE122">**
+
+**All rights reserved / Mọi quyền được bảo lưu.**
+Mã nguồn của website (HTML, CSS, JavaScript do dự án tự viết) **chưa** được cấp giấy phép
+sử dụng, sao chép hoặc phân phối lại cho bên thứ ba. Đây là trạng thái mặc định khi bạn chưa
+chọn giấy phép, và nó phù hợp với đồ án nộp giảng viên.
+
+## Nếu muốn mở mã nguồn
+
+Chỉ cần thay nội dung bên trên bằng một giấy phép chuẩn. Gợi ý:
+
+| Mục tiêu | Giấy phép phù hợp |
+|---|---|
+| Mở rộng nhất, ai cũng dùng được | MIT hoặc Apache-2.0 |
+| Cho phép học lại nhưng cấm dùng thương mại | CC BY-NC 4.0 |
+| Bản chỉnh sửa buộc phải mở tiếp | CC BY-SA 4.0 hoặc GPL-3.0 |
+
+Sau khi chọn: cập nhật dòng `"license"` trong `package.json` (ví dụ `"MIT"`), và **đọc mục
+"Giấy phép của tài sản bên thứ ba" dưới đây** — giấy phép bạn chọn chỉ áp dụng cho phần code
+của nhóm, **không** thay thế điều khoản của Three.js hay các mesh CC-BY-SA.
+
+## Giấy phép của tài sản bên thứ ba (BẮT BUỘC TUÂN THEO)
+
+Các thành phần sau **không thuộc quyền sở hữu của dự án** và giữ nguyên giấy phép gốc.
+Chi tiết đầy đủ: `CREDITS.md`.
+
+| Thành phần | Giấy phép | Nghĩa vụ khi phân phối lại |
+|---|---|---|
+| `js/vendor/three.min.js`, `OrbitControls.js`, `GLTFLoader.js` | MIT (Three.js r128) | Giữ thông báo bản quyền |
+| `assets/models/anatomy.glb`, `skeleton.glb` | CC BY-SA 2.1 JP / CC BY-SA 4.0 (BodyParts3D, Z-Anatomy), qua BodyExplorer (MIT) | **Ghi công + chia sẻ lại cùng giấy phép (share-alike)** nếu bạn phân phối lại hai tệp này |
+| `assets/models/heart · lungs · brain · liver · kidney · stomach · cardiovascular .glb` | **Chưa xác minh** — bộ "Model GP" nhận từ ngoài | **Phải kiểm tra điều khoản của thư viện/model nguồn trước khi công khai.** Nếu giấy phép cấm phân phối lại, hãy xoá khỏi repo và tải qua release/CDN riêng (xem `README.md`, mục "Đưa lên GitHub (bạn tự thực hiện)") |
+| Font Be Vietnam Pro | SIL Open Font License 1.1 | Nạp qua Google Fonts CDN, không lưu font trong repo |
+
+## Khuyến nghị cho đồ án nộp trường
+
+- Giữ **All rights reserved** nếu chỉ cần repo nội bộ / repo private nộp bài.
+- Nếu giảng viên yêu cầu repo **public** và bạn **không chắc** giấy phép của bộ model "Model GP":
+  thêm `assets/models/*.glb` vào `.gitignore`, đẩy repo không kèm model, rồi mô tả trong README
+  rằng model là tài liệu nội bộ. Website sẽ tự rơi về mô hình dựng bằng code cho trang Tim 3D và
+  hiển thị thông báo ở chế độ "Mạch máu thật" — không lỗi, không vi phạm.

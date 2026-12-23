@@ -1,0 +1,241 @@
+/* ============================================================
+ * AnatomAR — RESPONSIVE: bố cục theo kích thước màn hình
+ * ============================================================ */
+
+/* Máy tính bảng ngang */
+@media (max-width: 1100px) {
+  .main-nav a { padding: 8px 9px; font-size: 0.84rem; }
+  .lesson-layout { grid-template-columns: minmax(0, 1fr) 280px; }
+  .map-layout { grid-template-columns: minmax(0, 1fr) 300px; }
+  .td-layout { grid-template-columns: minmax(0, 1fr) 300px; }
+  .body3d-layout { grid-template-columns: minmax(0, 1fr) 300px; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .stat-cards { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Máy tính bảng dọc / điện thoại lớn */
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr; gap: 10px; }
+  .hero-visual { min-height: 240px; order: -1; }
+  .hero-heart-wrap { width: min(210px, 60%); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .lesson-layout, .map-layout, .about-grid, .td-layout, .body3d-layout, .org-layout { grid-template-columns: 1fr; }
+  .org-picker { position: static; flex-direction: row; overflow-x: auto; padding-bottom: 4px; }
+  .org-tab { grid-template-columns: auto auto; min-width: 132px; }
+  .org-tab .ot-size { display: none; }
+  .org-stage .ill3d-stage { min-height: 340px; }
+  .lesson-aside, .map-side, .body3d-side { position: static; }
+  .map-stage { min-height: 420px; }
+  .system-hero { grid-template-columns: 1fr; }
+  .td-canvas-wrap { height: 480px; }
+  .map-canvas-wrap { height: 480px; }
+  .body3d-canvas-wrap { height: 480px; }
+  .ill3d-stage { height: 380px; }
+  .td-sidebar { order: 2; }
+
+  /* Menu thu gọn */
+  .nav-toggle { display: flex; }
+  .main-nav {
+    position: fixed; top: var(--header-h); left: 0; right: 0;
+    flex-direction: column; gap: 4px; padding: 14px 18px 20px;
+    background: rgba(9, 15, 28, 0.98); border-bottom: 1px solid var(--line);
+    transform: translateY(-12px); opacity: 0; visibility: hidden;
+    transition: transform 0.25s, opacity 0.25s, visibility 0.25s;
+    max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+  }
+  .main-nav.open { transform: none; opacity: 1; visibility: visible; }
+  .main-nav a { padding: 12px 14px; font-size: 0.95rem; }
+  .user-chip .user-meta { display: none; }
+  .user-chip { padding: 4px; }
+}
+
+/* Điện thoại */
+@media (max-width: 620px) {
+  body { font-size: 15px; }
+  .app-main { padding: calc(var(--header-h) + 20px) 14px 56px; }
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; }
+  .stat-cards { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .stat-card { padding: 16px; }
+  .stat-card .sc-value { font-size: 1.5rem; }
+  .brand-sub { display: none; }
+  .hero-stats { gap: 16px; }
+  .quiz-question-card { padding: 20px 16px; }
+  .quiz-q-text { font-size: 1rem; }
+  .card { padding: 17px; }
+  .lesson-row .lr-main span { white-space: normal; }
+  .map-toolbar { position: static; padding: 8px 8px 0; justify-content: center; }
+  .map-view-toggle { position: static; margin: 8px auto 0; width: max-content; }
+  .map-view-toggle button { padding: 7px 10px; font-size: 0.74rem; }
+  .map-filter { position: static; margin: 8px auto 0; max-width: 100%; justify-content: center; }
+  .map-stage { display: flex; flex-direction: column; padding-bottom: 12px; }
+  .map-legend { position: static; margin: 10px 8px 0; width: calc(100% - 16px); flex-direction: row; flex-wrap: wrap; gap: 8px 14px; }
+  .map-stage svg { max-height: 62vh; }
+  .footer-inner { flex-direction: column; }
+  .footer-meta { align-items: flex-start; }
+  .lesson-nav .btn { flex: 1; }
+  .demo-account-row { flex-direction: column; align-items: flex-start; }
+  .toast-area { left: 14px; right: 14px; }
+  .toast { max-width: none; }
+  .role-picker { grid-template-columns: 1fr; }
+  .role-picker-3 { grid-template-columns: 1fr; }
+  .form-grid-2 { grid-template-columns: 1fr; gap: 0; }
+  .auth-card { padding: 24px 18px; }
+  .fc-card { min-height: 430px; }
+  .fc-face { padding: 20px 18px; }
+  .fc-controls .btn { flex: 1 1 44%; justify-content: center; }
+  .result-actions .btn { flex: 1; min-width: 140px; }
+  .td-stage { padding: 0; }
+  .td-canvas-wrap { height: 58vh; min-height: 340px; }
+  .td-toolbar { flex-direction: row; top: 8px; right: 8px; left: 8px; justify-content: flex-end; flex-wrap: wrap; }
+  .td-tool { width: 34px; height: 34px; }
+  .td-hotspot { width: 26px; height: 26px; font-size: 0.72rem; }
+  .map-canvas-wrap { height: 58vh; min-height: 340px; }
+  .ill3d-stage { height: 340px; }
+  .ill3d-toolbar { flex-direction: row; top: 8px; right: 8px; left: 8px; justify-content: flex-end; flex-wrap: wrap; }
+  .ill3d-tool { width: 32px; height: 32px; }
+  .ill3d-hotspot { width: 24px; height: 24px; font-size: 0.68rem; }
+  .ill3d-info { min-height: 70px; padding: 10px 13px; }
+  .ill3d-legend { padding: 0 13px 11px; }
+  .system-hero-3d { width: 104px; height: 104px; }
+  .td-steps { grid-template-columns: repeat(2, 1fr); }
+  .td-flowbar { gap: 8px; }
+  .td-flow-btn { flex: 1; }
+  .td-promo { gap: 12px; }
+  .td-promo .btn { width: 100%; justify-content: center; }
+  .crumbs-bar { gap: 8px; }
+
+  /* Cơ thể người 3D trên điện thoại */
+  .body3d-canvas-wrap { height: 58vh; min-height: 340px; }
+  .b3-zoombar { top: auto; bottom: 12px; right: 12px; }
+  .b3-viewbar { gap: 5px; }
+  .b3-vbtn { padding: 6px 9px; font-size: 0.72rem; min-width: 32px; }
+  .body3d-badge { font-size: 0.6rem; padding: 3px 9px; max-width: 60%; }
+  .body3d-controls { padding: 12px; gap: 12px; }
+  .b3-ctl-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px 10px; }
+  .b3-ctl label { font-size: 0.62rem; letter-spacing: 0.2px; }
+  .b3-ctl output { font-size: 0.66rem; }
+  .b3-switches { gap: 8px; }
+  .b3-switch { font-size: 0.72rem; padding: 5px 10px 5px 7px; }
+  .b3-groups-head { font-size: 0.64rem; }
+  .b3-mini { font-size: 0.66rem; padding: 3px 7px; }
+  .b3-chips { gap: 6px; }
+  .b3-chip { font-size: 0.7rem; padding: 4px 9px; }
+  .b3-search input { font-size: 0.82rem; }
+}
+/* Điều hướng thu gọn khi cửa sổ hẹp hoặc người dùng phóng to trình duyệt. */
+@media (max-width: 1000px) {
+  .header-inner { gap: 12px; }
+  .header-actions { margin-left: auto; }
+  .nav-toggle { display: flex; align-items: center; justify-content: center; min-width: 42px; min-height: 42px; }
+  .main-nav {
+    position: fixed; top: var(--header-h); left: 0; right: 0; margin: 0;
+    display: flex; flex-direction: column; gap: 4px; padding: 12px max(16px, env(safe-area-inset-right)) 18px max(16px, env(safe-area-inset-left));
+    background: rgba(9, 15, 28, .98); border-bottom: 1px solid var(--line);
+    max-height: calc(100dvh - var(--header-h)); overflow-y: auto; overscroll-behavior: contain;
+    transform: translateY(-10px); opacity: 0; visibility: hidden;
+    transition: transform .2s, opacity .2s, visibility .2s;
+  }
+  .main-nav.open { transform: none; opacity: 1; visibility: visible; }
+  .main-nav a { white-space: normal; padding: 11px 14px; font-size: .95rem; }
+  .user-chip .user-meta { display: none; }
+  .user-chip { padding: 4px; }
+}
+.app-main, .app-main > *, .body-hub-content, .body-hub-content > *,
+.body3d-layout > *, .map-layout > *, .org-layout > *, .lesson-layout > *,
+.td-layout > *, .grid > *, .form-grid-2 > * { min-width: 0; }
+.app-main { overflow-wrap: anywhere; }
+.table-scroll { max-width: 100%; overflow-x: auto; }
+.site-footer { padding-bottom: max(76px, env(safe-area-inset-bottom)); }
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .body3d-layout, .map-layout, .lesson-layout, .td-layout { grid-template-columns: minmax(0, 1fr); }
+  .body3d-side, .map-side, .lesson-aside { position: static; }
+}
+@media (max-width: 900px) {
+  .body3d-canvas-wrap, .map-canvas-wrap, .td-canvas-wrap { height: min(62dvh, 560px); min-height: 280px; }
+  .body-hub-nav { gap: 6px; }
+  .body-hub-nav a { padding: 8px 12px; }
+  .body3d-controls .b3-row { min-width: 0; }
+}
+@media (max-width: 620px) {
+  .app-main { padding-left: max(12px, env(safe-area-inset-left)); padding-right: max(12px, env(safe-area-inset-right)); }
+  .header-inner { padding: 0 12px; gap: 6px; }
+  .header-actions, .user-area { gap: 6px; }
+  .brand { gap: 6px; }
+  .brand-mark { width: 25px; height: 25px; }
+  .brand-text { font-size: 1.05rem; }
+  .user-area .btn { padding: 7px 8px; font-size: .75rem; }
+  .body3d-canvas-wrap, .map-canvas-wrap, .td-canvas-wrap { height: min(58dvh, 440px); min-height: 240px; }
+  .body3d-controls .mf-btn { min-height: 40px; }
+  .body-hub-nav a { font-size: .8rem; }
+  .app-main input:not([type="range"]):not([type="checkbox"]):not([type="radio"]),
+  .app-main textarea, .app-main select, .anatom-chat textarea { font-size: 16px; }
+}
+@media (max-width: 360px) {
+  .header-inner { padding: 0 8px; gap: 4px; }
+  .brand { gap: 4px; }
+  .brand-text { font-size: .95rem; }
+  .brand-mark { width: 21px; height: 21px; }
+  .header-actions, .user-area { gap: 3px; }
+  .user-area .btn { padding: 6px; }
+  .nav-toggle { min-width: 36px; min-height: 38px; padding: 6px; }
+  .stat-cards { grid-template-columns: 1fr; }
+}
+/* Mở rộng trình xem 3D, kể cả khi không hỗ trợ Fullscreen API. */
+.body3d-stage:fullscreen, .body3d-stage.is-expanded {
+  display: flex; flex-direction: column; width: 100%; height: 100%;
+  background: var(--bg1); border-radius: 0; overflow: hidden;
+}
+.body3d-stage.is-expanded { position: fixed; inset: 0; z-index: 1200; height: 100dvh; }
+.body3d-stage:fullscreen .body3d-canvas-wrap, .body3d-stage.is-expanded .body3d-canvas-wrap {
+  flex: 1; min-height: 0; height: auto;
+}
+.body3d-stage:fullscreen .body3d-controls, .body3d-stage.is-expanded .body3d-controls {
+  flex: 0 0 auto; max-height: 42dvh; overflow-y: auto;
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+body:has(.body3d-stage.is-expanded) { overflow: hidden; }
+.app-main:has(.body3d-stage.is-expanded) { animation: none; }
+
+
+/* Nhóm điều hướng */
+.main-nav { align-items: center; overflow: visible; }
+.main-nav a.active::after { display: none; }
+.nav-group { position: relative; }
+.nav-group-toggle {
+  display: flex; align-items: center; gap: 5px; white-space: nowrap;
+  background: transparent; color: var(--muted); border: 0; border-radius: 9px;
+  padding: 7px 10px; font: inherit; font-size: .86rem; font-weight: 600; cursor: pointer;
+}
+.nav-group-toggle:hover, .nav-group-toggle.active, .nav-group-toggle[aria-expanded="true"] {
+  color: var(--text); background: var(--surface2);
+}
+.nav-submenu {
+  position: absolute; top: calc(100% + 7px); left: 0; z-index: 110;
+  min-width: 165px; padding: 6px; border: 1px solid var(--line);
+  border-radius: 12px; background: var(--bg1); box-shadow: var(--shadow);
+}
+.nav-submenu a { display: block; padding: 9px 12px; }
+@media (min-width: 1001px) and (max-width: 1280px) {
+  .header-inner { gap: 8px; padding: 0 14px; }
+  .brand-sub, .user-chip .user-meta { display: none; }
+  .main-nav a, .nav-group-toggle { padding: 7px 6px; font-size: .82rem; }
+  .header-actions, .user-area { gap: 5px; }
+}
+@media (max-width: 1000px) {
+  .main-nav { align-items: stretch; }
+  .nav-group-toggle { width: 100%; justify-content: space-between; padding: 11px 14px; font-size: .95rem; }
+  .nav-submenu { position: static; margin: 2px 0 6px 14px; box-shadow: none; }
+}
+
+.progress-details { margin: 14px 0; }
+.progress-details summary { cursor: pointer; color: var(--cyan); font-weight: 600; }
+.progress-details ul { list-style: none; padding: 0; margin: 10px 0 0; }
+.progress-details li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--line-soft); font-size: .86rem; }
+.progress-details li span { color: var(--muted); text-align: right; flex-shrink: 0; }
+.progress-flashcards { margin-top: 18px; }

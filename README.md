@@ -73,5 +73,3 @@ Các mô hình, thư viện và tài nguyên bên ngoài được sử dụng tr
 
 **Nhom 3 - Anh Em Siêu Nhân**  
 Dự án học phần CSE122.
-
-Maintainer: [@Striker-cyber331](https://github.com/Striker-cyber331)

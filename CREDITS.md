@@ -131,3 +131,11 @@ Danh sách bổ sung cho các tệp trong assets/models. Tên tác giả, nguồ
 - Sơ đồ SVG và dữ liệu tương tác cơ thể: js/shared/study-diagrams.js, body-atlas.js, body-picking.js và các thành phần liên quan. Đây là sơ đồ phục vụ học tập, có thể giản lược cấu trúc.
 - Bài học, câu hỏi và flashcard được tổ chức trong các mô-đun dữ liệu của website. Chatbot và giao diện đề xuất học liệu nằm tại js/shared/chatbot.js và js/shared/suggestions.js.
 - Nguồn tham khảo kiến thức đã nêu ở trên gồm [OpenStax Anatomy and Physiology](https://openstax.org/details/books/anatomy-and-physiology) và [Z-Anatomy](https://www.z-anatomy.com/). Giấy phép của nội dung bên ngoài cần được kiểm tra theo từng tài sản.
+
+
+
+
+
+
+
+                                                                                                         Nguyễn Hoàng Nam - Nguyễn Đức Nguyên - Nguyễn Công Sơn

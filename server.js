@@ -6,8 +6,8 @@
 const http = require("http");
 const fs = require("fs");
 const path = require("path");
-const suggestions = require("./suggestion-data");
-const catalog = require("./catalog-data");
+const suggestions = require("./js/data/suggestion-data");
+const catalog = require("./js/data/catalog-data");
 
 const ROOT = __dirname;
 const PORT = process.env.PORT || 8080;

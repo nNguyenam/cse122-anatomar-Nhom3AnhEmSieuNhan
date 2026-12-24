@@ -126,3 +126,11 @@
 @media (pointer: coarse) {
   .view-pan-pad { grid-template-columns: repeat(3, 38px); grid-template-rows: repeat(2, 38px); }
 }
+
+
+.quick-login { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.quick-login h2 { margin: 0 0 4px; font-size: 1rem; }
+.quick-login > p { margin: 0 0 12px; color: var(--muted); font-size: .85rem; }
+.quick-login-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.quick-login-options .btn { min-height: 42px; padding: 8px; white-space: normal; }
+@media (max-width: 520px) { .quick-login-options { grid-template-columns: 1fr; } .quick-login-options .btn { justify-content: flex-start; } }

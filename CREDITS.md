@@ -67,14 +67,7 @@ của website. Học liệu phục vụ **học tập**, **không** phải lời
 
 ---
 
-## 6. Tham khảo cấu trúc
-
-- Repo nhóm [khanhhuyen-ops/cse122-anatomar-team404](https://github.com/khanhhuyen-ops/cse122-anatomar-team404)
-  — tham khảo **triết lý tổ chức thư mục** ở giai đoạn thiết kế; dự án không sao chép code.
-
----
-
-## 7. Tài khoản demo
+## 6. Tài khoản demo
 
 `sv@anatomar.vn` / `123456` (sinh viên) và `gv@anatomar.vn` / `123456` (giảng viên) là tài khoản
 **mẫu cố ý đặt sẵn** trong `js/shared/store.js` để trình diễn luồng đăng nhập. Chúng **không phải**

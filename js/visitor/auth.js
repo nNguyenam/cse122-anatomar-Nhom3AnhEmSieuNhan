@@ -54,6 +54,15 @@ window.AuthViews = (function () {
           <p class="form-error" id="loginError" role="alert"></p>
           <button class="btn btn-primary" type="submit" style="width:100%;">Đăng nhập →</button>
         </form>
+        <section class="quick-login" aria-labelledby="quickLoginTitle">
+          <h2 id="quickLoginTitle">Đăng nhập nhanh</h2>
+          <p>Dùng tài khoản mẫu theo vai trò</p>
+          <div class="quick-login-options">
+            <button type="button" class="btn btn-ghost" data-quick-login="anatomar@gmail.com"><span aria-hidden="true">🎓</span> Sinh viên</button>
+            <button type="button" class="btn btn-ghost" data-quick-login="giangvien.anatomar@gmail.com"><span aria-hidden="true">📚</span> Giảng viên</button>
+            <button type="button" class="btn btn-ghost" data-quick-login="admin.anatomar@gmail.com"><span aria-hidden="true">⚙️</span> Quản trị viên</button>
+          </div>
+        </section>
         ${cfg.allowRegistration ? `<p class="auth-switch">Chưa có tài khoản? <a href="#/dang-ky">Đăng ký ngay</a></p>` : ""}
       </div>
     </div>`;
@@ -97,6 +106,9 @@ window.AuthViews = (function () {
       e.preventDefault();
       doLogin(document.getElementById("loginIdentifier").value, document.getElementById("loginPassword").value);
     });
+    document.querySelectorAll("[data-quick-login]").forEach(button=>button.addEventListener("click",()=>{
+      doLogin(button.dataset.quickLogin,"123456");
+    }));
 
   }
 

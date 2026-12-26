@@ -640,7 +640,6 @@ window.Views = (function () {
           <ul class="small muted" style="padding-left:18px;margin:0;">
             <li>HTML ngữ nghĩa + CSS thuần + JavaScript thuần, không framework UI; riêng 3D dùng <a href="https://threejs.org" target="_blank" rel="noopener">Three.js r128</a> (MIT) lưu cục bộ, nạp lười khi vào trang có mô hình 3D.</li>
             <li><b>Mô hình .glb giải phẫu:</b> các tệp trong <code>assets/models/</code> được tải qua <code>GLTFLoader</code>. Trang web chuẩn hóa kích thước, vật liệu và ẩn một số lớp nền khi hiển thị. Sơ đồ SVG minh họa các cấu trúc chưa có lưới 3D riêng.</li>
-            <li>Cấu trúc thư mục tham khảo từ repo nhóm <a href="https://github.com/khanhhuyen-ops/cse122-anatomar-team404" target="_blank" rel="noopener">cse122-anatomar-team404</a> (giai đoạn thiết kế).</li>
             <li>Nội dung giải phẫu biên soạn ở mức nhập môn từ kiến thức giáo khoa chuẩn; không thay thế tài liệu giảng dạy chính thức.</li>
           </ul>
         </div>

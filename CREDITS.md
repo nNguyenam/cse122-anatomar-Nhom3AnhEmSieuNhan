@@ -85,6 +85,16 @@ Khi sử dụng hoặc phân phối lại các mô hình trong dự án, cần g
 
 Các mô hình có giấy phép **CC BY-NC 4.0** chỉ được sử dụng cho mục đích phi thương mại. Các mô hình có giấy phép **CC BY-SA 4.0** yêu cầu tác phẩm phái sinh được chia sẻ theo giấy phép tương thích.
 
+## 8. Công cụ AI được sử dụng
+
+Trong quá trình phát triển AnomAR, nhóm có sử dụng các công cụ AI sau:
+
+- **Qoder:** hỗ trợ xây dựng nền tảng ban đầu và cấu trúc chính của dự án.
+- **ChatGPT (Codex):** hỗ trợ chỉnh sửa mã nguồn, hoàn thiện chức năng, viết và rà soát tài liệu.
+- **Antigravity:** hỗ trợ thiết kế, chỉnh sửa giao diện và hoàn thiện các thành phần còn lại của website.
+
+Nhóm chịu trách nhiệm kiểm tra, chỉnh sửa, tích hợp và phê duyệt toàn bộ sản phẩm cuối cùng. Các công cụ AI chỉ đóng vai trò hỗ trợ và không được xem là tác giả hoặc chủ sở hữu của dự án.
+
 ---
 
 Nhóm phát triển: **Nguyễn Hoàng Nam — Nguyễn Đức Nguyên — Nguyễn Công Sơn**

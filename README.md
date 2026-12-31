@@ -1,4 +1,4 @@
-# AnomAR — Học giải phẫu các hệ cơ quan
+# AnatomAR — Học giải phẫu các hệ cơ quan
 
 **AnomAR** là website học giải phẫu người bằng tiếng Việt, được phát triển trong khuôn khổ đồ án học phần CSE122. Website kết hợp bài học theo hệ cơ quan, mô hình 3D, sơ đồ SVG tương tác và công cụ ôn tập để hỗ trợ người học quan sát vị trí, cấu tạo và chức năng của các cơ quan.
 

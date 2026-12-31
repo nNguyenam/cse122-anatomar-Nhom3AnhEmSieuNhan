@@ -226,3 +226,7 @@ Nội dung và mô hình phục vụ học tập. Sơ đồ có thể được g
 | 1 | Nguyễn Hoàng Nam |
 | 2 | Nguyễn Đức Nguyên |
 | 3 | Nguyễn Công Sơn |
+
+## Trello
+
+[Xem bảng Trello của nhóm](https://trello.com/b/Cuq3ZxGV/anatomar-btl-cse122)

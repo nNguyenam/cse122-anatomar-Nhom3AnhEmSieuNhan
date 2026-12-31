@@ -2,7 +2,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
-const directory = path.join(__dirname, ".data");
+const directory = path.join(__dirname, "..", "..", ".data");
 const file = path.join(directory, "suggestions.json");
 function read() {
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : [];

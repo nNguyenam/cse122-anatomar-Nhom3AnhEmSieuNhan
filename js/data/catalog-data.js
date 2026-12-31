@@ -2,7 +2,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
-const file = path.join(__dirname, "db.json");
+const file = path.join(__dirname, "..", "..", "db.json");
 const collections = ["bodySystems", "organs", "organModels", "quizQuestions", "flashcards"];
 function read() { return JSON.parse(fs.readFileSync(file, "utf8")); }
 function save(db) {

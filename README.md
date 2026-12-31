@@ -216,3 +216,13 @@ Nội dung và mô hình phục vụ học tập. Sơ đồ có thể được g
 
 **Nhóm 3 — Anh Em Siêu Nhân**  
 Đồ án học phần CSE122.
+
+## Thiết kế Figma và thành viên nhóm
+
+[Thiết kế Figma của nhóm AnomAR](https://www.figma.com/design/LDS4VUv9RcGGIAbaUzTdv4/Untitled?node-id=2-7098&t=rjikUtKrkrVInfFC-1)
+
+| STT | Thành viên |
+|---|---|
+| 1 | Nguyễn Hoàng Nam |
+| 2 | Nguyễn Đức Nguyên |
+| 3 | Nguyễn Công Sơn |
